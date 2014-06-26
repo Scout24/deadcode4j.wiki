@@ -1,5 +1,9 @@
+# *deadcode4j*
 *deadcode4j* is a Maven plugin that helps you find code that is no longer used by your application. It is especially useful for cleaning up legacy code.
 
-deadcode4j v1.5
+## Documentation
+* deadcode4j v1.5
+* deadcode4j v1.6-SNAPSHOT
 
-deadcode4j v1.6-SNAPSHOT
+## Miscellaneous
+Read [here](http://sebastiankirsch.blogspot.com/2013/10/introducing-dedcode4j.html) how it all started.
