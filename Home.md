@@ -6,4 +6,5 @@
 * deadcode4j v1.6-SNAPSHOT
 
 ## Miscellaneous
+_deadcode4j_ uses [[Semantic Versioning]].  
 Read [here](http://sebastiankirsch.blogspot.com/2013/10/introducing-dedcode4j.html) how it all started.
