@@ -9,4 +9,5 @@
 
 If you know of any other false positives, please report an [issue](https://github.com/ImmobilienScout24/deadcode4j/issues/new).
 
-In general, I recommend using [ack](http://beyondgrep.com/) to manually double-check if a class is really dead. Also, inspecting the implemented interfaces, the superclasses and annotations of a supposedly dead class should be done before finally dumping the code.
+In general, I recommend using [ack](http://beyondgrep.com/) to manually double-check if a class is really dead.  
+Also, inspecting the implemented interfaces, the superclasses and annotations of a supposedly dead class should be done before finally dumping the code.
