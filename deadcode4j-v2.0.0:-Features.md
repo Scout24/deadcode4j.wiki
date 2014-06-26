@@ -10,7 +10,7 @@
     - recognizes [Spring XML NamespaceHandlers](http://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/extensible-xml.html) as _live code_
 - recognizing classes annotated with those [Spring annotations](http://docs.spring.io/spring/docs/3.2.4.RELEASE/spring-framework-reference/html/beans.html#beans-stereotype-annotations) as _live code_:
     - `org.springframework.jmx.export.annotation.ManagedResource`
-    - `org.springframework.stereotype.Component` *recursively examines annotations, thus other annotations like e.g. `@Controller` also mark classes as _live code_*
+    - `org.springframework.stereotype.Component` *annotations are examined recursively, thus other annotations like e.g. `@Controller` also mark classes as _live code_*
 - recognizing [Spring Data custom repositories](http://docs.spring.io/spring-data/data-commons/docs/1.6.x/reference/html/repositories.html#repositories.custom-implementations): custom implementations are treated as _live code_
     - *recognizes only custom implementations following the default naming convention `RepositoryNameImpl`*
 - parsing `web.xml`
