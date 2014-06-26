@@ -5,7 +5,7 @@ Simply run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find -Dmaven.test.s
 
 ## Documentation
 * [[deadcode4j v1.5]]
-* deadcode4j v1.6-SNAPSHOT
+* [[deadcode4j v2.0.0-SNAPSHOT|deadcode4j v2.0.0]]
 
 ## Miscellaneous
 _deadcode4j_ uses [[Semantic Versioning]].  
