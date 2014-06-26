@@ -3,3 +3,4 @@
     * [[Usage|deadcode4j v1.5: Usage]]
     * [[Configuration|deadcode4j v1.5: Configuration]]
     * [[Features|deadcode4j v1.5: Features]]
+    * [[False Positives|deadcode4j v1.5: False Positives]]
