@@ -1,10 +1,10 @@
 ### Usage
 * [[deadcode4j-maven-plugin:find|deadcode4j v1.5: Usage#deadcode4j-maven-pluginfind]]
-  Analyzes the project after triggering the _package_ phase.
+  analyzes the project after triggering the _package_ phase.
 * [[deadcode4j-maven-plugin:find-only|deadcode4j v1.5: Usage#deadcode4j-maven-pluginfind-only]]
-  Analyzes the project __without__ triggering the _package_ phase. Use only when project is already packaged.
+  analyzes the project __without__ triggering the _package_ phase. Use only when project is already packaged.
 * [[deadcode4j-maven-plugin:help|deadcode4j v1.5: Usage#deadcode4j-maven-pluginhelp]]
-  Lists the available goals & parameters.
+  lists the available goals & parameters.
 
 ### Features
 Apart from bytecode analysis, *deadcode4j* supports several Frameworks and their *auto-magic*: Spring, Hibernate, most of JEE, Apache Tiles, Castor, Axis, JAXB and more. [[Here|deadcode4j v1.5: Features]] is the full list.  
