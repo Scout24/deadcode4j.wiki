@@ -2,7 +2,7 @@
 * [[deadcode4j-maven-plugin:find|deadcode4j v1.5: Usage#deadcode4j-maven-pluginfind]]
   analyzes the project after triggering the _package_ phase.
 * [[deadcode4j-maven-plugin:find-only|deadcode4j v1.5: Usage#deadcode4j-maven-pluginfind-only]]
-  analyzes the project __without__ triggering the _package_ phase. Use only when project is already packaged.
+  analyzes the project __without__ triggering the _package_ phase. Use only when your project is already packaged.
 * [[deadcode4j-maven-plugin:help|deadcode4j v1.5: Usage#deadcode4j-maven-pluginhelp]]
   lists the available goals & parameters.
 
