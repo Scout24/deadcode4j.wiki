@@ -12,10 +12,12 @@ The output will look something like this:
     [WARNING]   de.is24.deadcode4j.Bar
     [WARNING]   de.is24.deadcode4j.SomeAnnotatedClass
     
-_The `-Dmaven.test.skip=true` part skips compiling & executing tests, as they are not relevant for the analysis._
+_The `-Dmaven.test.skip=true` part skips compiling & executing tests, as they are not relevant for the analysis._  
+This goal can be [[adapted to your needs|deadcode4j v1.5: Configuration]].
 
 ### `deadcode4j-maven-plugin:find-only`
-As an alternative, you can run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find-only` which performs the same analysis, but without triggering the _package phase_. This is intended for repeated analysis (e.g. after updating the configuration) or if your project is already packaged.
+As an alternative, you can run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find-only` which performs the same analysis, but without triggering the _package phase_. This is intended for repeated analysis (e.g. after updating the configuration) or if your project is already packaged.  
+This goal supports the same [[configuration|deadcode4j v1.5: Configuration]] as `find`.
 
 ### `deadcode4j-maven-plugin:help`
 Lists the available goals & parameters.
