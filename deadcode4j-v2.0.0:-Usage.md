@@ -12,7 +12,7 @@ The output will look something like this:
     [WARNING]   de.is24.deadcode4j.Bar
     [WARNING]   de.is24.deadcode4j.SomeAnnotatedClass
     
-_The `-Dmaven.test.skip=true` part skips compiling & executing tests, as they are not relevant for the analysis._  
+_The `-Dmaven.test.skip=true` part skips compiling & executing tests, as they are not relevant for the analysis. Likewise, you may add `-Dinvoker.skip=true` if you're using the invoker plugin._  
 This goal can be [[adapted to your needs|deadcode4j v2.0.0: Configuration]].
 
 ### deadcode4j-maven-plugin:find-only
