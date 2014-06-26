@@ -53,6 +53,8 @@
 
 ### Customization
 - recognizing classes annotated with custom specified annotations as _live code_
+    - Annotations are processed recursively; i.e. if you list `@Annotation` here and a class is annotated with `@SubAnnotation` which in is itself annotated with `@Annotation`, that class is marked as _live code_
+    - Annotations marked with `@Inherited` will cause subclasses of a class with such an annotation to be marked as _live code_ as well
     - issue a warning if an annotation is not found in the class path and thus is likely to not exist
 - recognizing classes implementing custom specified interfaces as _live code_
     - issue a warning if an interface is not found in the class path and thus is likely to not exist
