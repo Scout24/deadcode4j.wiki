@@ -24,7 +24,7 @@ If you want to configure the plugin and make use of some of its features, list *
 _Note that it if you do not intend to bind *deadcode4j* to a lifecycle phase, it is sufficient to define *deadcode4j* under the `pluginManagement` section as listed above._  
 Now run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find-only` and you'll get
 
-    [INFO] --- deadcode4j-maven-plugin:1.5:find-without-packaging (default-cli) @ someProject ---
+    [INFO] --- deadcode4j-maven-plugin:1.5:find-only (default-cli) @ someProject ---
     [INFO] Analyzed 42 class(es).
     [INFO] Ignoring 1 class(es) which seem(s) to be unused.
     [WARNING] Found 1 unused class(es):
