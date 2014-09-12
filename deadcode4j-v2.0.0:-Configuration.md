@@ -30,10 +30,6 @@ Now run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find-only` (assuming y
     [WARNING] Found 1 unused class(es):
     [WARNING]   de.is24.deadcode4j.Bar
 
-If not configured otherwise, _deadcode4j_ will request your permission to send some usage statistics. Use Maven's `-B` parameter to prevent user interaction.
-
-Using Maven's `-o` parameter will skip sending usage statistics and checking for updates - even if configured otherwise.
-
 ### Configuration Parameters
 
 -   **annotationsMarkingLiveCode**
@@ -88,11 +84,13 @@ Using Maven's `-o` parameter will skip sending usage statistics and checking for
 
 -   **skipSendingUsageStatistics**
 
-    Set to `true` to skip sending usage statistics. Set to `false` to send statistics without user interaction.
+    Set to `true` to skip sending usage statistics. Set to `false` to send statistics without user interaction.  
+    __User property__ is `deadcode4j.skipSendingStatistics`                                                    
 
 -   **skipUpdateCheck**
 
-    Set to `true` to skip the update check performed at startup.
+    Set to `true` to skip the update check performed at startup.  
+    __User property__ is `deadcode4j.skipUpdate`
 
 -   **superClassesMarkingLiveCode**
 
@@ -101,4 +99,5 @@ Using Maven's `-o` parameter will skip sending usage statistics and checking for
 -   **usageStatisticsComment**
 
     A comment to send along with the usage statistics.  
-    State a testimonial, refer to your project, provide a way to contact you, request a feature, have fun!
+    State a testimonial, refer to your project, provide a way to contact you, request a feature, have fun!  
+    __User property__ is `deadcode4j.statisticsComment`
