@@ -84,12 +84,14 @@ Now run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find-only` (assuming y
 
 -   **skipSendingUsageStatistics**
 
-    Set to `true` to skip sending usage statistics. Set to `false` to send statistics without user interaction.  
+    Set to `true` to skip sending usage statistics; set to `false` to send statistics without user interaction.
+    When running Maven with the `-o` flag, sendings statistics is skipped. Likewise, if this property is not set to `false` and Maven runs with the `-B` flag, statistics are not send.  
     __User property__ is `deadcode4j.skipSendingStatistics`                                                    
 
 -   **skipUpdateCheck**
 
-    Set to `true` to skip the update check performed at startup.  
+    Set to `true` to skip the update check performed at startup.
+    When running Maven with the `-o` flag, checking for updates is skipped.  
     __User property__ is `deadcode4j.skipUpdate`
 
 -   **superClassesMarkingLiveCode**
