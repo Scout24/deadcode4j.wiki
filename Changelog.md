@@ -21,6 +21,7 @@
 * calculate class path for each project & pass along to analyzers
     * analyze each module with its own context
     * establish possibility to pass on intermediate results to depending modules
+* moved _ignore classes_ feature to its own Analyzer
 * performs an update check when starting up
 * may send usage statistics to Google Forms
 
