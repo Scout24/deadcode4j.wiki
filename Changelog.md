@@ -1,3 +1,9 @@
+## v.2.1.0-SNAPSHOT
+### Features
+### Internal
+
+####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.0...master)
+
 ## v.2.0.0-SNAPSHOT
 ### Features
 * ByteCodeAnalyzers know have access to the full class path
@@ -25,7 +31,7 @@
 * performs an update check when starting up
 * may send usage statistics to Google Forms
 
-####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-1.5...master)
+####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-1.5...deadcode4j-maven-plugin-2.0.0)
 
 ## v.1.5 [&rarr;announcement](http://sebastiankirsch.blogspot.com/2014/04/deadcode4j-v15-released.html)
 ### Features
