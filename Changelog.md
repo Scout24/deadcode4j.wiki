@@ -4,7 +4,8 @@
 
 ####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.0...master)
 
-## v.2.0.0-SNAPSHOT
+## v.2.0.0 [&rarr;announcement](http://sebastiankirsch.blogspot.com/2014/09/deadcode4j-v200-released.html)
+
 ### Features
 * ByteCodeAnalyzers know have access to the full class path
     * `AnnotationsAnalyzer` now
