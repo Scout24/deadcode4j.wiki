@@ -1,3 +1,5 @@
+[[deadcode4j v2.0.0]] has been released.
+
 ### Usage
 * [[deadcode4j-maven-plugin:find|deadcode4j v1.5: Usage#deadcode4j-maven-pluginfind]]
   analyzes the project after triggering the _package_ phase.

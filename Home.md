@@ -3,9 +3,9 @@
 
 Simply run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find -Dmaven.test.skip=true` to analyze your project.
 
-## Documentation
+## Documentation         
+* [[deadcode4j v2.0.0]]
 * [[deadcode4j v1.5]]
-* [[deadcode4j v2.0.0-SNAPSHOT|deadcode4j v2.0.0]]
 
 ## Miscellaneous
 _deadcode4j_ uses [[Semantic Versioning]].  
