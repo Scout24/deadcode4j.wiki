@@ -1,7 +1,7 @@
 Features
 --------
 * [ ] support Java8
-    * see matazoid/javaparser #27
+    * see [matazoid/javaparser #27](https://github.com/matozoid/javaparser/issues/27)
         * help define appropriate javacc grammar file
     * use JDK's AST compiler
         * http://java.dzone.com/articles/using-java-compiler-tree-api
