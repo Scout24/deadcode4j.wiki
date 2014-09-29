@@ -1,5 +1,12 @@
 Features
 --------
+* [ ] support Java8
+    * see matazoid/javaparser #27
+        * help define appropriate javacc grammar file
+    * use JDK's AST compiler
+        * http://java.dzone.com/articles/using-java-compiler-tree-api
+        * http://www.tutego.de/blog/javainsel/2012/07/mit-der-internen-compiler-api-auf-den-ast-einer-klasse-zugreifen/
+        * https://today.java.net/pub/a/today/2008/04/10/source-code-analysis-using-java-6-compiler-apis.html
 * [ ] recognize cyclic dependencies
     * [ ] actually, better to report which parts of the code are really used
     * [ ] "really used" means either marked as such manually or because the application breaks if the class (and its minions) is removed, i.e. the class is listed in sth. like web.xml
