@@ -7,6 +7,11 @@ Features
         * http://java.dzone.com/articles/using-java-compiler-tree-api
         * http://www.tutego.de/blog/javainsel/2012/07/mit-der-internen-compiler-api-auf-den-ast-einer-klasse-zugreifen/
         * https://today.java.net/pub/a/today/2008/04/10/source-code-analysis-using-java-6-compiler-apis.html
+        * It seems that in order to use this compiler, I need JDK8:
+            * When using the running JDK's compiler, I need deadcode4j to be compiled with JDK8 as well (or I try to extract this stuff into an own module and try to to compile this backward-compatible :/
+            * Another problem is that I'm tied to a specific JDK (shipping the `com.sun.tools` stuff) then
+            * When  trying to use [jsr308-compiler](http://types.cs.washington.edu/jsr308/), I also need a java8 jdk to compile and run
+    * Look at [ANTLR](http://www.antlr.org/)
 * [ ] recognize cyclic dependencies
     * [ ] actually, better to report which parts of the code are really used
     * [ ] "really used" means either marked as such manually or because the application breaks if the class (and its minions) is removed, i.e. the class is listed in sth. like web.xml
