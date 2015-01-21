@@ -1,6 +1,7 @@
 ## v.2.1.0-SNAPSHOT
 ### Bug Fixes
 * The `ReferenceToConstanstsAnalyzer` now also recognizes references from nested classes to constants of the declaring class hierarchy; this also speeds up the analysis a tad.
+* Fixed [#10](https://github.com/ImmobilienScout24/deadcode4j/issues/10): Correct calculation of anonymous classes' names
 
 ### Features
 
