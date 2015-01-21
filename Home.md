@@ -4,7 +4,7 @@
 Simply run `mvn de.is24.mavenplugins:deadcode4j-maven-plugin:find -Dmaven.test.skip=true` to analyze your project.
 
 ## Documentation         
-* [[deadcode4j v2.0.0]]
+* [[deadcode4j v2.0.*|deadcode4j v2.0.0]]
 * [[deadcode4j v1.5]]
 
 ## Miscellaneous

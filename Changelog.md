@@ -1,16 +1,20 @@
 ## v.2.1.0-SNAPSHOT
 ### Bug Fixes
-* The `ReferenceToConstanstsAnalyzer` now also recognizes references from nested classes to constants of the declaring class hierarchy; this also speeds up the analysis a tad.
-* Fixed [#10](https://github.com/ImmobilienScout24/deadcode4j/issues/10): Correct calculation of anonymous classes' names
 
 ### Features
 
 ### Internal
 
-####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.0...master)
+####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.1...master)
+
+## v.2.0.1
+### Bug Fixes
+* The `ReferenceToConstanstsAnalyzer` now also recognizes references from nested classes to constants of the declaring class hierarchy; this also speeds up the analysis a tad.
+* Fixed [#10](https://github.com/ImmobilienScout24/deadcode4j/issues/10): Correct calculation of anonymous classes' names
+
+####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.0...deadcode4j-maven-plugin-2.0.1)
 
 ## v.2.0.0 [&rarr;announcement](http://sebastiankirsch.blogspot.com/2014/09/deadcode4j-v200-released.html)
-
 ### Features
 * ByteCodeAnalyzers know have access to the full class path
     * `AnnotationsAnalyzer` now
