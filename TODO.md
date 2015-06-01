@@ -28,3 +28,4 @@ Features
 Internals
 ---------
 * [ ] see if JDK's [`jdeps`](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=8003562) can be used instead of the custom dependency detection
+    * this might be an inspiration: http://blog.codefx.org/tools/first-release-of-jdeps-maven-plugin/
