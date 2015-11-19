@@ -1,7 +1,9 @@
 ## v.2.1.0-SNAPSHOT
 ### Bug Fixes
+* Fixed XML text handling for subclasses of `SimpleXmlAnalyzer`
 
 ### Features
+* [stefanbirkner](https://github.com/stefanbirkner) introduced `JerseyWebXmlAnalyzer` which finds references to [custom Jersey Application classes](https://jersey.java.net/documentation/latest/deployment.html#deployment.servlet.2.application)
 
 ### Internal
 
