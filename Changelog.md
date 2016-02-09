@@ -4,6 +4,7 @@
 
 ### Features
 * [stefanbirkner](https://github.com/stefanbirkner) introduced `JerseyWebXmlAnalyzer` which finds references to [custom Jersey Application classes](https://jersey.java.net/documentation/latest/deployment.html#deployment.servlet.2.application)
+* [Added Java8 support!](https://github.com/ImmobilienScout24/deadcode4j/issues/18) Now those lambdas can be parsed!
 
 ### Internal
 
