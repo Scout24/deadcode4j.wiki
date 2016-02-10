@@ -5,8 +5,10 @@
 ### Features
 * [stefanbirkner](https://github.com/stefanbirkner) introduced `JerseyWebXmlAnalyzer` which finds references to [custom Jersey Application classes](https://jersey.java.net/documentation/latest/deployment.html#deployment.servlet.2.application)
 * [Added Java8 support!](https://github.com/ImmobilienScout24/deadcode4j/issues/18) Now those lambdas can be parsed!
+* `SpringXmlAnalyzer` now finds references due to static calls made by `org.springframework.beans.factory.config.MethodInvokingFactoryBean`
 
 ### Internal
+* Introduced `ExtendedXmlAnalyzer` that is able to build more complex XPath expressions for StAX
 
 ####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.1...master)
 
@@ -19,7 +21,7 @@
 
 ## v.2.0.0 [&rarr;announcement](http://sebastiankirsch.blogspot.com/2014/09/deadcode4j-v200-released.html)
 ### Features
-* ByteCodeAnalyzers know have access to the full class path
+* ByteCodeAnalyzers now have access to the full class path
     * `AnnotationsAnalyzer` now
         * recursively examines the annotations
         * examines the superclasses for annotations marked with `@Inherited`
