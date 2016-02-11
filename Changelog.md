@@ -1,4 +1,11 @@
-## v.2.1.0-SNAPSHOT
+## v.2.1.1-SNAPSHOT
+### Bug Fixes
+### Features
+### Internal
+
+####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.1.0...master)
+
+## v.2.1.0
 ### Bug Fixes
 * Fixed XML text handling for subclasses of `SimpleXmlAnalyzer`
 
@@ -10,7 +17,7 @@
 ### Internal
 * Introduced `ExtendedXmlAnalyzer` that is able to build more complex XPath expressions for StAX
 
-####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.1...master)
+####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.0.1...deadcode4j-maven-plugin-2.1.0)
 
 ## v.2.0.1
 ### Bug Fixes
