@@ -1,6 +1,7 @@
-## v.2.1.1-SNAPSHOT
+## v.2.2.0-SNAPSHOT
 ### Bug Fixes
 ### Features
+* [stefanbirkner](https://github.com/stefanbirkner) introduced `LogbackXmlAnalyzer` which finds references to [classes defined in logback.xml configuration files](http://logback.qos.ch/manual/configuration.html)
 ### Internal
 
 ####[code changes](https://github.com/ImmobilienScout24/deadcode4j/compare/deadcode4j-maven-plugin-2.1.0...master)
